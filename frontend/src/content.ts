@@ -39,18 +39,13 @@ export const schedule: { title: string; isMain?: boolean }[] = [
 
 export const stats: { value: string; label: string }[] = [
   { value: '[000]', label: '함께한 날' },
-  { value: '[000]', label: '넘긴 마감' },
-  { value: '[000]', label: '회의 횟수' },
-  { value: '[000]', label: '마신 커피 (잔)' },
+  { value: '[000]', label: '함께한 프로젝트' },
+  { value: '[000]', label: '함께 마신 커피 수' },
 ]
 
-export const history: { date: string; title: string; description: string }[] = [
-  { date: '[YYYY.MM]', title: '프로젝트 킥오프', description: '모든 것이 시작된 첫 회의' },
-  { date: '[YYYY.MM]', title: '첫 번째 큰 고비', description: '[어떤 일이 있었는지 한 줄]' },
-  { date: '[YYYY.MM]', title: '첫 출시 / 첫 성과', description: '[어떤 일이 있었는지 한 줄]' },
-  { date: '[YYYY.MM]', title: '새 멤버 합류', description: '[어떤 일이 있었는지 한 줄]' },
-  { date: '2026.12', title: '그리고 오늘, 시상식', description: '2년 가까운 여정에 박수를' },
-]
+// 연혁 (비워두면 화면에 표시되지 않음). 예:
+// { date: '2025.03', title: '프로젝트 킥오프', description: '모든 것이 시작된 첫 회의' },
+export const history: { date: string; title: string; description: string }[] = []
 
 export type Event = typeof event
 export type Nominee = (typeof nominees)[number]

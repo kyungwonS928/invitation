@@ -13,7 +13,6 @@ export default function ReviewPage() {
           <br />
           2026년까지.
         </h1>
-        <p>달력보다 길었던 우리의 시간을 숫자와 이야기로 모았습니다. 시상식 전에 천천히 돌아봐 주세요.</p>
       </section>
 
       <section className="section section--alt section--bordered" aria-labelledby="numbers-title">
@@ -25,7 +24,7 @@ export default function ReviewPage() {
             </h2>
           </div>
           <Stats stats={stats} />
-          <HistoryTimeline items={history} />
+          {history.length > 0 && <HistoryTimeline items={history} />}
         </div>
       </section>
 
