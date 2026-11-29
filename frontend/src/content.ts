@@ -38,9 +38,9 @@ export const schedule: { title: string; isMain?: boolean }[] = [
 ]
 
 export const stats: { value: string; label: string }[] = [
-  { value: '[000]', label: '함께한 날' },
-  { value: '[000]', label: '함께한 프로젝트' },
-  { value: '[000]', label: '함께 마신 커피 수' },
+  { value: '645', label: '함께한 날' },
+  { value: '6', label: '함께한 프로젝트' },
+  { value: '200+', label: '함께 마신 커피 수' },
 ]
 
 // 연혁 (비워두면 화면에 표시되지 않음). 예:
