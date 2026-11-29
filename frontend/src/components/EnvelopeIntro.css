@@ -30,9 +30,10 @@
 
 .intro__hint {
   margin: 0;
-  font-size: 16px;
-  letter-spacing: 0.08em;
-  color: var(--muted);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 20px;
+  color: var(--gold);
   transition: opacity 0.4s ease;
 }
 .intro--opening .intro__hint,

@@ -73,11 +73,11 @@ export default function EnvelopeIntro() {
           </button>
         </div>
         <p className="intro__hint" aria-hidden="true">
-          봉인을 눌러 초대장을 열어보세요
+          Tap the seal to open your invitation
         </p>
       </div>
       <button className="intro__skip" type="button" onClick={() => setPhase('leaving')}>
-        건너뛰기
+        Skip
       </button>
     </div>
   )
