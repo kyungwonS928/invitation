@@ -8,10 +8,13 @@ export default function ReviewPage() {
     <>
       <section className="review-hero">
         <div className="eyebrow eyebrow--italic">Looking Back</div>
-        <h1>
-          2025년부터,
-          <br />
-          2026년까지.
+        <h1 className="review-hero__title">
+          <span className="review-hero__line">
+            <em>From</em> 2025,
+          </span>
+          <span className="review-hero__line">
+            <em>to</em> 2026.
+          </span>
         </h1>
       </section>
 

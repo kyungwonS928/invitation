@@ -107,3 +107,8 @@ a:hover { color: var(--gold-hover); }
 .nominee__name { font-family: var(--font-serif-kr); font-size: 24px; font-weight: 700; line-height: 1.3; word-break: keep-all; }
 .nominee__tag { padding-top: 12px; border-top: 1px solid var(--line-2); font-size: 12px; letter-spacing: 0.2em; color: var(--muted); }
 @media (max-width: 640px) { .nominee { flex-basis: 260px; height: 400px; } }
+
+/* 1년 돌아보기 히어로: 영문 디스플레이 타이틀 */
+.review-hero .review-hero__title { display: flex; flex-direction: column; align-items: center; font-family: var(--font-display); font-weight: 800; font-size: clamp(64px, 11vw, 148px); line-height: 0.98; letter-spacing: -0.01em; }
+.review-hero__line em { font-style: italic; font-weight: 500; color: var(--gold); font-size: 0.62em; margin-right: 0.12em; letter-spacing: 0; }
+.review-hero__line:last-child { padding-left: 0.9em; }
