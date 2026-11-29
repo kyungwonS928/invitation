@@ -103,7 +103,6 @@ a:hover { color: var(--gold-hover); }
 .nominee__photo { position: relative; flex: 1; border-radius: 6px; overflow: hidden; background: radial-gradient(ellipse at 50% 35%, #214A3C 0%, var(--ink-2) 75%); display: flex; align-items: flex-end; justify-content: center; }
 .nominee__photo img { position: absolute; inset: 14px 10px 0; width: calc(100% - 20px); height: calc(100% - 14px); object-fit: contain; object-position: center bottom; filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff) drop-shadow(0 4px 8px rgba(0, 0, 0, 0.35)); }
 .nominee__silhouette { width: 62%; color: var(--line-3); }
-.nominee__no { position: absolute; top: 8px; left: 8px; padding: 4px 9px; border-radius: 6px; background: var(--ink); font-family: var(--font-display); font-size: 22px; font-weight: 700; line-height: 1; color: var(--gold); }
 .nominee__body { display: flex; flex-direction: column; gap: 12px; padding: 0 12px; }
 .nominee__name { font-family: var(--font-serif-kr); font-size: 24px; font-weight: 700; line-height: 1.3; word-break: keep-all; }
 .nominee__tag { padding-top: 12px; border-top: 1px solid var(--line-2); font-size: 12px; letter-spacing: 0.2em; color: var(--muted); }

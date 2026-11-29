@@ -32,12 +32,11 @@ function Silhouette() {
   )
 }
 
-function NomineeCard({ n, i, clone }: { n: Nominee; i: number; clone?: boolean }) {
+function NomineeCard({ n, clone }: { n: Nominee; clone?: boolean }) {
   return (
     <article className="nominee" aria-hidden={clone || undefined} inert={clone || undefined}>
       <div className="nominee__photo">
         {n.image ? <img src={import.meta.env.BASE_URL + n.image} alt={clone ? '' : `${n.name} 캐릭터`} loading="lazy" /> : <Silhouette />}
-        <div className="nominee__no">{String(i + 1).padStart(2, '0')}</div>
       </div>
       <div className="nominee__body">
         <div className="nominee__name">{n.name}</div>
@@ -164,10 +163,10 @@ export default function NomineesCarousel({ nominees }: { nominees: Nominee[] }) 
         onWheel={markInteraction}
       >
         {nominees.map((n, i) => (
-          <NomineeCard key={i} n={n} i={i} />
+          <NomineeCard key={i} n={n} />
         ))}
         {nominees.map((n, i) => (
-          <NomineeCard key={`clone-${i}`} n={n} i={i} clone />
+          <NomineeCard key={`clone-${i}`} n={n} clone />
         ))}
       </div>
     </div>
