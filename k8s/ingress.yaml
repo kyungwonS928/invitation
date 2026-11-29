@@ -1,0 +1,21 @@
+# nginx ingress controller 기준. 도메인/TLS는 환경에 맞게 수정하세요.
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: invitation
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: awards.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: frontend
+                port:
+                  number: 80
+  # tls:
+  #   - hosts: [awards.example.com]
+  #     secretName: awards-tls

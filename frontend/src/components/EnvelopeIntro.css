@@ -1,0 +1,159 @@
+/* 첫 진입 봉투 인트로 */
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* 봉투 폭: 화면 폭과 높이 모두에 맞춰 최대한 크게 */
+  --env-w: min(760px, 92vw, calc((100vh - 120px) / 0.98));
+  --env-w: min(760px, 92vw, calc((100dvh - 120px) / 0.98));
+  background: radial-gradient(ellipse at 50% 40%, var(--ink-2) 0%, var(--ink) 70%);
+  transition: opacity 0.9s ease, visibility 0s linear 0.9s;
+}
+.intro--leaving { opacity: 0; visibility: hidden; pointer-events: none; }
+
+.intro__stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  /* 초대장이 봉투 위로 올라올 공간 */
+  padding-top: calc(var(--env-w) * 0.33);
+  animation: intro-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes intro-in {
+  from { opacity: 0; transform: translateY(24px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+
+.intro__hint {
+  margin: 0;
+  font-size: 16px;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  transition: opacity 0.4s ease;
+}
+.intro--opening .intro__hint,
+.intro--leaving .intro__hint { opacity: 0; }
+
+.intro__skip {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+.intro__skip:hover { color: var(--cream); }
+.intro__skip:focus-visible, .seal:focus-visible { outline: 2px solid var(--gold-hover); outline-offset: 4px; }
+
+/* 봉투 */
+.envelope {
+  position: relative;
+  width: var(--env-w);
+  aspect-ratio: 8 / 5;
+  perspective: 1400px;
+  filter: drop-shadow(0 30px 40px rgba(0, 0, 0, 0.35));
+}
+.envelope__back {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: 6px;
+  background: #1B4033;
+  border: 1px solid var(--line-3);
+}
+.envelope__pocket {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #24503F 0%, #1E4537 100%);
+  clip-path: polygon(0 0, 50% 54%, 100% 0, 100% 100%, 0 100%);
+}
+.envelope__flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 58%;
+  z-index: 4;
+  background: linear-gradient(180deg, #2A5A48 0%, #24503F 100%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  transform-origin: top center;
+  transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1), z-index 0s linear 0.35s;
+}
+.intro--opening .envelope__flap,
+.intro--leaving .envelope__flap { transform: rotateX(180deg); z-index: 0; }
+
+/* 봉인 (밀랍 씰) */
+.seal {
+  position: absolute;
+  left: 50%;
+  top: 58%;
+  z-index: 5;
+  --seal: clamp(80px, calc(var(--env-w) * 0.2), 140px);
+  width: var(--seal);
+  height: var(--seal);
+  margin: calc(var(--seal) / -2) 0 0 calc(var(--seal) / -2);
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transform: rotate(-8deg);
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.45));
+  animation: seal-pulse 2.4s ease-in-out 1s infinite;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+.seal:hover { transform: rotate(-8deg) scale(1.05); }
+.wax { display: block; width: 100%; height: 100%; }
+/* 열 때: 봉인이 살짝 부풀었다가 사라짐 */
+.intro--opening .seal,
+.intro--leaving .seal { animation: none; transform: rotate(-8deg) scale(1.25); opacity: 0; pointer-events: none; }
+@keyframes seal-pulse {
+  0%, 100% { filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.45)) drop-shadow(0 0 0 rgba(216, 182, 92, 0)); }
+  50% { filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.45)) drop-shadow(0 0 14px rgba(216, 182, 92, 0.45)); }
+}
+
+/* 초대장 카드 */
+.letter {
+  position: absolute;
+  left: 5%;
+  right: 5%;
+  top: 5%;
+  bottom: 5%;
+  z-index: 2;
+  padding: calc(var(--env-w) * 0.02);
+  border-radius: 4px;
+  background: var(--cream);
+  color: var(--ink);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.6s;
+}
+.intro--opening .letter { transform: translateY(-58%); }
+.intro--leaving .letter { transform: translateY(-58%) scale(1.12); transition: transform 0.9s ease; }
+
+.letter__inner {
+  height: 100%;
+  border: 1px solid var(--gold);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--env-w) * 0.018);
+  text-align: center;
+}
+.letter__title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: calc(var(--env-w) * 0.1);
+  line-height: 1;
+}
