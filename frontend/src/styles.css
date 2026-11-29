@@ -74,9 +74,11 @@ a:hover { color: var(--gold-hover); }
 .review-hero { max-width: 1200px; margin: 0 auto; padding: 128px 32px 120px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px; }
 .review-hero h1 { margin: 0; font-family: var(--font-serif-kr); font-weight: 700; font-size: clamp(40px, 6vw, 76px); line-height: 1.25; }
 .review-hero p { margin: 0; word-break: keep-all; max-width: 620px; font-size: 18px; line-height: 1.8; color: var(--muted-2); }
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; text-align: center; }
-.stat__value { font-family: var(--font-display); font-size: 64px; font-weight: 700; line-height: 1.1; color: var(--gold); }
-.stat__label { color: #E3E9E2; margin-top: 8px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px 32px; }
+/* 큰 숫자 + 오른쪽 아래에 붙는 라벨 */
+.stat { display: flex; justify-content: center; align-items: flex-end; gap: 10px; }
+.stat__value { font-family: var(--font-display); font-size: clamp(72px, 9vw, 128px); font-weight: 700; line-height: 0.85; color: var(--gold); }
+.stat__label { color: #E3E9E2; font-size: 17px; font-weight: 500; white-space: nowrap; padding-bottom: 2px; }
 .history { max-width: 760px; width: 100%; margin: 0 auto; padding: 0; list-style: none; }
 .history__row { display: grid; grid-template-columns: 120px 1fr; gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--line-2); }
 .history__date { font-family: var(--font-display); font-size: 18px; color: var(--gold); }
