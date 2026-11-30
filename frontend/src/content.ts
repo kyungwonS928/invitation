@@ -54,15 +54,12 @@ export const history: { date: string; title: string; description?: string }[] = 
   { date: '2025.08', title: '콜마 프로젝트 종료' },
   { date: '2025.08', title: 'CS Wind 프로젝트 시작' },
   { date: '2025.09', title: 'BK Best Award 수상' },
-  { date: '2025.10', title: '정우맨 결혼' },
   { date: '2025.11', title: '다함께 에버랜드' },
-  { date: '2026.01–03', title: '지옥 같던 시간…' },
+  { date: '2026.01–03', title: '프로젝트 마무리, 함께 버텨낸 석 달' },
   { date: '2026.04', title: '다함께 롯데월드' },
   { date: '2026.04', title: 'CS Wind 1차 완료보고' },
-  { date: '2026.05', title: '태순맨 결혼' },
   { date: '2026.06', title: '다함께 고기리' },
   { date: '2026.07', title: 'CS Wind 2차 시작' },
-  { date: '2026.10', title: '유진맨 결혼' },
   { date: '2026.11', title: 'CS Wind 2차 종료' },
 ]
 
