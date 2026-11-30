@@ -15,20 +15,30 @@
 .intro--leaving { opacity: 0; visibility: hidden; pointer-events: none; }
 
 .intro__stage {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 40px;
   /* 초대장이 봉투 위로 올라올 공간 */
   padding-top: calc(var(--env-w) * 0.33);
+  /* 닫혀 있을 땐 그 공간만큼 올려서 봉투를 화면 정중앙에, 열리면 내려와서 초대장+봉투가 중앙에 */
+  translate: 0 calc(var(--env-w) * -0.165);
+  transition: translate 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
   animation: intro-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
+.intro--opening .intro__stage,
+.intro--leaving .intro__stage { translate: 0 0; }
 @keyframes intro-in {
   from { opacity: 0; transform: translateY(24px) scale(0.96); }
   to { opacity: 1; transform: none; }
 }
 
 .intro__hint {
+  position: absolute;
+  top: calc(100% + 40px);
+  left: 50%;
+  translate: -50% 0;
+  white-space: nowrap;
   margin: 0;
   font-family: var(--font-display);
   font-style: italic;
@@ -78,6 +88,8 @@
   border-radius: 6px;
   background: linear-gradient(180deg, #24503F 0%, #1E4537 100%);
   clip-path: polygon(0 0, 50% 54%, 100% 0, 100% 100%, 0 100%);
+  /* 초대장이 올라오는 애니메이션 중에도 V자 잘림이 풀리지 않도록 처음부터 별도 레이어로 */
+  will-change: transform;
 }
 .envelope__flap {
   position: absolute;
