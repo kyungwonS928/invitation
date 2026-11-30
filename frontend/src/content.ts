@@ -8,8 +8,7 @@ export const event = {
   dateLabel: '12월 9일 (수)',
   timeLabel: '오후 4시',
   venue: 'SK U타워 7층 Oasis Room',
-  footerDate: '12.09 WED 16:00',
-  hosts: ['김보경', '신경원'],
+  host: 'BK & KW',
   heroMessage: '2026년 한해, 정말 고생 많았습니다.\n올해의 주인공인 당신을 시상식에 초대합니다.',
 }
 

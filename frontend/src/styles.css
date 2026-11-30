@@ -43,8 +43,6 @@ a:hover { color: var(--gold-hover); }
 .btn--gold:hover { background: var(--gold-hover); color: var(--ink); }
 .btn--outline { border: 1px solid var(--gold); color: var(--gold); }
 .footer { border-top: 1px solid var(--line); padding: 32px; text-align: center; font-size: 13px; color: var(--muted); }
-.footer__line { display: block; word-break: keep-all; }
-.footer__line + .footer__line { margin-top: 6px; }
 
 /* Hero */
 .hero { max-width: 1200px; margin: 0 auto; padding: 136px 32px 128px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px; }
