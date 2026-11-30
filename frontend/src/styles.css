@@ -43,6 +43,8 @@ a:hover { color: var(--gold-hover); }
 .btn--gold:hover { background: var(--gold-hover); color: var(--ink); }
 .btn--outline { border: 1px solid var(--gold); color: var(--gold); }
 .footer { border-top: 1px solid var(--line); padding: 32px; text-align: center; font-size: 13px; color: var(--muted); }
+.footer__line { display: block; word-break: keep-all; }
+.footer__line + .footer__line { margin-top: 6px; }
 
 /* Hero */
 .hero { max-width: 1200px; margin: 0 auto; padding: 136px 32px 128px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px; }
@@ -92,7 +94,12 @@ a:hover { color: var(--gold-hover); }
   .hero { padding: 96px 20px 88px; }
   .h2 { font-size: 32px; }
   .history__row { grid-template-columns: 1fr; gap: 6px; }
+  .hero__title br { display: none; }
+  /* 'Applied-AI-3' 한 줄이 좁은 폰에서도 넘치지 않게 (글자폭 ≈ 6 × font-size) */
+  .hero__title { font-size: min(56px, calc((100vw - 40px) / 6.1)); }
+  .hero__word { display: block; }
 }
+.hero__word--nowrap { white-space: nowrap; }
 
 /* React 구현에서 추가 (시안의 inline style 대체 + 로딩 상태) */
 .section--bordered { border-bottom: 1px solid var(--line); }

@@ -11,9 +11,10 @@ export default function Hero({ event }: { event: Event }) {
       <TrophyIcon width={64} height={78} strokeWidth={2} color="var(--gold)" />
       <div className="eyebrow eyebrow--italic">You are cordially invited to</div>
       <h1 className="hero__title">
-        The {event.team}
+        {/* 데스크톱: The Applied-AI-3 / Awards 2026, 모바일: 단어마다 한 줄 */}
+        <span className="hero__word">The</span> <span className="hero__word hero__word--nowrap">{event.team}</span>
         <br />
-        Awards 2026
+        <span className="hero__word">Awards</span> <span className="hero__word">2026</span>
       </h1>
       <p className="hero__message">
         <Lines text={event.heroMessage} />
