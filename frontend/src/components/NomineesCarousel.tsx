@@ -36,7 +36,7 @@ function NomineeCard({ n, clone }: { n: Nominee; clone?: boolean }) {
   return (
     <article className="nominee" aria-hidden={clone || undefined} inert={clone || undefined}>
       <div className="nominee__photo">
-        {n.image ? <img src={import.meta.env.BASE_URL + n.image} alt={clone ? '' : `${n.name} 캐릭터`} loading="lazy" /> : <Silhouette />}
+        {n.image ? <img src={`${import.meta.env.BASE_URL}${n.image}?v=${__BUILD_ID__}`} alt={clone ? '' : `${n.name} 캐릭터`} loading="lazy" /> : <Silhouette />}
       </div>
       <div className="nominee__body">
         <div className="nominee__name">{n.name}</div>
