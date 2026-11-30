@@ -4,7 +4,7 @@
 // ─────────────────────────────────────────────────────────────
 
 export const event = {
-  team: 'Applied-AI-3',
+  team: 'Intelligence',
   dateLabel: '12월 9일 (수)',
   timeLabel: '오후 4시',
   venue: 'SK U타워 7층 Oasis Room',
@@ -33,7 +33,7 @@ export const nominees: { name: string; image?: string }[] = [
 export const schedule: { title: string; isMain?: boolean }[] = [
   { title: 'Opening' },
   { title: 'Review 2026' },
-  { title: 'The Applied-AI-3 Awards', isMain: true },
+  { title: 'The Intelligence Awards', isMain: true },
   { title: 'Lucky Draw' },
   { title: 'Dinner' },
 ]

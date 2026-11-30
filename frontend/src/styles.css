@@ -93,7 +93,7 @@ a:hover { color: var(--gold-hover); }
   .h2 { font-size: 32px; }
   .history__row { grid-template-columns: 1fr; gap: 6px; }
   .hero__title br { display: none; }
-  /* 'Applied-AI-3' 한 줄이 좁은 폰에서도 넘치지 않게 (글자폭 ≈ 6 × font-size) */
+  /* 팀명 한 줄이 좁은 폰에서도 넘치지 않게 (글자폭 ≈ 6 × font-size) */
   .hero__title { font-size: min(56px, calc((100vw - 40px) / 6.1)); line-height: 1.08; }
   .hero__word { display: block; }
 }
