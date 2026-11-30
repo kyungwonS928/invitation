@@ -26,6 +26,8 @@ export const nominees: { name: string; image?: string }[] = [
   { name: '신경원', image: 'nominees/08.png' },
   { name: '심혜주', image: 'nominees/09.png' },
   { name: '이민아', image: 'nominees/10.png' },
+  { name: '문다영', image: 'nominees/11.png' },
+  { name: '최태순', image: 'nominees/12.png' },
 ]
 
 export const schedule: { title: string; isMain?: boolean }[] = [
