@@ -17,16 +17,16 @@ export const event = {
 //        비워두면 기본 실루엣이 보입니다.
 export const nominees: { name: string; image?: string }[] = [
   { name: '김보경', image: 'nominees/01.png' },
+  { name: '문다영', image: 'nominees/11.png' },
   { name: '박정우', image: 'nominees/02.png' },
-  { name: '최유진', image: 'nominees/03.png' },
   { name: '송재승', image: 'nominees/04.png' },
-  { name: '이소연', image: 'nominees/05.png' },
   { name: '송준호', image: 'nominees/06.png' },
   { name: '송효섭', image: 'nominees/07.png' },
   { name: '신경원', image: 'nominees/08.png' },
   { name: '심혜주', image: 'nominees/09.png' },
   { name: '이민아', image: 'nominees/10.png' },
-  { name: '문다영', image: 'nominees/11.png' },
+  { name: '이소연', image: 'nominees/05.png' },
+  { name: '최유진', image: 'nominees/03.png' },
   { name: '최태순', image: 'nominees/12.png' },
 ]
 
