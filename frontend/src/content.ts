@@ -45,8 +45,8 @@ export const stats: { value: string; label: string }[] = [
 
 // 연혁 (비워두면 화면에 표시되지 않음). description 은 선택 — 빼면 제목만 보입니다.
 export const history: { date: string; title: string; description?: string }[] = [
-  { date: '2025.03', title: '신입 온보딩', description: '모든 것이 시작된 달' },
-  { date: '2025.05', title: '진짜 일을 맡게 되다', description: '그리고 첫 CS Wind 출장' },
+  { date: '2025.03', title: '신입 온보딩' },
+  { date: '2025.05', title: '신입 구성원 프로젝트 투입' },
   { date: '2025.06', title: 'PBAA 구매 · 세무 프로젝트 종료' },
   { date: '2025.06', title: '다함께 방탈출' },
   { date: '2025.07', title: 'CS Wind PoC · MI 프로젝트 종료' },
@@ -54,15 +54,15 @@ export const history: { date: string; title: string; description?: string }[] = 
   { date: '2025.08', title: '콜마 프로젝트 종료' },
   { date: '2025.08', title: 'CS Wind 프로젝트 시작' },
   { date: '2025.09', title: 'BK Best Award 수상' },
-  { date: '2025.10', title: '정우 결혼' },
+  { date: '2025.10', title: '정우맨 결혼' },
   { date: '2025.11', title: '다함께 에버랜드' },
-  { date: '2026.01–03', title: '지옥 같던 시간…', description: '다들 살아남았습니다' },
+  { date: '2026.01–03', title: '지옥 같던 시간…' },
   { date: '2026.04', title: '다함께 롯데월드' },
   { date: '2026.04', title: 'CS Wind 1차 완료보고' },
-  { date: '2026.05', title: '태순 결혼' },
+  { date: '2026.05', title: '태순맨 결혼' },
   { date: '2026.06', title: '다함께 고기리' },
   { date: '2026.07', title: 'CS Wind 2차 시작' },
-  { date: '2026.10', title: '유진 결혼' },
+  { date: '2026.10', title: '유진맨 결혼' },
   { date: '2026.11', title: 'CS Wind 2차 종료' },
 ]
 
