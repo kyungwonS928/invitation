@@ -100,6 +100,9 @@ a:hover { color: var(--gold-hover); }
   .hero__word { display: block; }
 }
 .hero__word--nowrap { white-space: nowrap; }
+/* 모바일에서만 줄바꿈 */
+.br-mobile { display: none; }
+@media (max-width: 640px) { .br-mobile { display: inline; } }
 
 /* React 구현에서 추가 (시안의 inline style 대체 + 로딩 상태) */
 .section--bordered { border-bottom: 1px solid var(--line); }

@@ -34,7 +34,8 @@ export default function ReviewPage() {
       <section className="closing">
         <div className="eyebrow eyebrow--italic">See you on Dec 9</div>
         <h2>
-          이 모든 순간의 주인공들,
+          이 모든 순간의 <br className="br-mobile" />
+          주인공들,
           <br />
           시상식에서 만나요.
         </h2>
