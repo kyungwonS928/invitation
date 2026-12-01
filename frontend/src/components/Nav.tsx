@@ -7,7 +7,7 @@ export default function Nav() {
     <header className="nav">
       <div className="nav__inner">
         <Link className="nav__brand" to="/">
-          {event.team} AWARDS 2026
+          {event.team} Awards 2026
         </Link>
         <nav className="nav__links" aria-label="페이지">
           {ROUTES.map((r) => (
