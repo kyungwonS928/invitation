@@ -30,12 +30,12 @@ export const nominees: { name: string; image?: string }[] = [
   { name: '최태순', image: 'nominees/12.png' },
 ]
 
-export const schedule: { title: string; isMain?: boolean }[] = [
+export const schedule: { title: string; isMain?: boolean; note?: string }[] = [
   { title: 'Opening' },
   { title: 'Review 2026' },
   { title: 'The Intelligence Awards', isMain: true },
   { title: 'Lucky Draw' },
-  { title: 'Dinner' },
+  { title: 'Dinner', note: '협찬 : 5년차 이상 선배들의 와인 & 위스키' },
 ]
 
 export const stats: { value: string; label: string }[] = [
