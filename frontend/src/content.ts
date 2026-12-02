@@ -35,7 +35,7 @@ export const schedule: { title: string; isMain?: boolean; note?: string }[] = [
   { title: 'Review 2026' },
   { title: 'The Intelligence Awards', isMain: true },
   { title: 'Lucky Draw' },
-  { title: 'Dinner', note: '협찬 : 5년차 이상 선배들의 와인 & 위스키' },
+  { title: 'Dinner', note: '🥂 협찬 : 5년차 이상 선배들의 와인 & 위스키' },
 ]
 
 export const stats: { value: string; label: string }[] = [

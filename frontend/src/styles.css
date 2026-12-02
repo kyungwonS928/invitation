@@ -69,9 +69,10 @@ a:hover { color: var(--gold-hover); }
 .dots__item::before { content: ""; position: absolute; left: -43px; top: 9px; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); border: 2px solid var(--gold); }
 .dots__item--main::before { left: -48px; top: 4px; width: 24px; height: 24px; border: 0; background: var(--gold); box-shadow: 0 0 0 6px rgba(216, 182, 92, 0.18); }
 .dots__title { font-family: var(--font-display); font-size: 24px; font-weight: 700; }
-/* 협찬 문구: 금색 테두리 배지로 눈에 띄게 */
-.dots__note { width: fit-content; flex-basis: auto; margin-top: 4px; padding: 8px 16px; border: 1px solid rgba(216, 182, 92, 0.55); border-radius: 999px; background: rgba(216, 182, 92, 0.1); color: var(--gold); font-size: 16px; font-weight: 500; word-break: keep-all; }
-.dots__item:has(.dots__note) .dots__title { flex-basis: 100%; }
+/* 협찬 문구: 제목 오른쪽 금색 배지 (좁으면 아래로 줄바꿈) */
+.dots__note { width: fit-content; flex-basis: auto; padding: 6px 14px; border: 1px solid rgba(216, 182, 92, 0.55); border-radius: 999px; background: rgba(216, 182, 92, 0.1); color: var(--gold); font-size: 16px; font-weight: 500; word-break: keep-all; }
+@media (max-width: 640px) { .dots__note { font-size: 13px; padding: 5px 12px; white-space: nowrap; } }
+@media (max-width: 359px) { .dots__note { white-space: normal; } }
 
 /* Review page */
 .review-hero { max-width: 1200px; margin: 0 auto; padding: 128px 32px 120px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px; }
